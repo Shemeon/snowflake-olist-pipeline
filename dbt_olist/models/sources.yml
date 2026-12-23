@@ -1,0 +1,10 @@
+version: 2
+sources:
+  - name: bronze
+    database: praktyka
+    schema: bronze
+    tables:
+      - name: klienci
+      - name: zamowienia
+      - name: pozycje
+      - name: platnosci

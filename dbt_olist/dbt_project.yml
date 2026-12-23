@@ -1,0 +1,11 @@
+name: 'dbt_olist'
+version: '1.0.0'
+config-version: 2
+
+profile: 'olist'
+
+model-paths: ["models"]
+
+models:
+  dbt_olist:
+    +materialized: view
